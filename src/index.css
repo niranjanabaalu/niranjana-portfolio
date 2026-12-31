@@ -7,20 +7,22 @@
    Design tokens — single source of truth for the whole portfolio
    ========================================================================== */
 :root {
-  /* Palette: Nature Green & Cream */
-  --green-700: #2E5D45;   /* botanical green (brand, projects section) */
-  --green-900: #1F3F30;   /* deeper green (footer, hover states) */
-  --sage: #A7B89B;        /* decorative lines and borders only */
-  --sage-pale: #D9E4D1;
-  --stone: #EAE6D9;
-  --ivory: #F8F6EE;
-  --ink: #25291F;
-  --ink-soft: #484E41;    /* 7.6:1 on ivory */
-  --ink-muted: #5C6354;   /* 5.5:1 on ivory, 4.7:1 on stone */
-  --clay: #C87555;        /* restrained accent: hairlines and small marks only */
+  /* Palette: Sage Green & Dusty Rose */
+  --green-700: #5E7A57;   /* muted sage (brand, projects section) */
+  --green-900: #3E5140;   /* deeper sage (footer, hover states) */
+  --sage: #A9BC9E;        /* soft sage for decorative lines and borders */
+  --sage-pale: #DCE5D4;   /* pale sage */
+  --stone: #EFEAE3;       /* warm neutral */
+  --ivory: #FBF8F5;       /* page background */
+  --ink: #2C312E;
+  --ink-soft: #4B524C;    /* high contrast on ivory */
+  --ink-muted: #6C736C;   /* muted body text */
+  --clay: #C58A96;        /* dusty rose accent: hairlines and small marks */
+  --rose: #C58A96;        /* dusty rose (brand accent) */
+  --rose-pale: #F2E3E6;   /* pale dusty rose */
 
-  --hairline: rgba(37, 41, 31, 0.16);
-  --hairline-light: rgba(248, 246, 238, 0.24);
+  --hairline: rgba(44, 49, 46, 0.16);
+  --hairline-light: rgba(251, 248, 245, 0.24);
 
   /* Typography */
   --font-display: 'Instrument Serif', 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -35,7 +37,7 @@
   --transition-slow: 0.8s var(--ease);
 
   /* Decorative line-art sprig (inline SVG, no extra request) */
-  --sprig: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 320' fill='none' stroke='%23A7B89B' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M80 316 L80 14 M80.0 290.0 C106.0 284.0 126.0 264.0 130.0 236.0 C104.0 244.0 84.0 262.0 80.0 290.0 Z M80.0 290.0 L116.0 252.0 M80.0 250.0 C55.3 244.3 36.3 225.3 32.5 198.7 C57.2 206.3 76.2 223.4 80.0 250.0 Z M80.0 250.0 L45.8 213.9 M80.0 205.0 C103.4 199.6 121.4 181.6 125.0 156.4 C101.6 163.6 83.6 179.8 80.0 205.0 Z M80.0 205.0 L112.4 170.8 M80.0 165.0 C57.9 159.9 40.9 142.9 37.5 119.1 C59.6 125.9 76.6 141.2 80.0 165.0 Z M80.0 165.0 L49.4 132.7 M80.0 125.0 C99.5 120.5 114.5 105.5 117.5 84.5 C98.0 90.5 83.0 104.0 80.0 125.0 Z M80.0 125.0 L107.0 96.5 M80.0 90.0 C63.1 86.1 50.1 73.1 47.5 54.9 C64.4 60.1 77.4 71.8 80.0 90.0 Z M80.0 90.0 L56.6 65.3 M80.0 55.0 C93.0 52.0 103.0 42.0 105.0 28.0 C92.0 32.0 82.0 41.0 80.0 55.0 Z M80.0 55.0 L98.0 36.0 M80.0 32.0 C69.6 29.6 61.6 21.6 60.0 10.4 C70.4 13.6 78.4 20.8 80.0 32.0 Z M80.0 32.0 L65.6 16.8 M80.0 16.0 C93.0 13.0 103.0 3.0 105.0 -11.0 C92.0 -7.0 82.0 2.0 80.0 16.0 Z M80.0 16.0 L98.0 -3.0'/%3E%3C/svg%3E");
+  --sprig: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 320' fill='none' stroke='%23A9BC9E' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M80 316 L80 14 M80.0 290.0 C106.0 284.0 126.0 264.0 130.0 236.0 C104.0 244.0 84.0 262.0 80.0 290.0 Z M80.0 290.0 L116.0 252.0 M80.0 250.0 C55.3 244.3 36.3 225.3 32.5 198.7 C57.2 206.3 76.2 223.4 80.0 250.0 Z M80.0 250.0 L45.8 213.9 M80.0 205.0 C103.4 199.6 121.4 181.6 125.0 156.4 C101.6 163.6 83.6 179.8 80.0 205.0 Z M80.0 205.0 L112.4 170.8 M80.0 165.0 C57.9 159.9 40.9 142.9 37.5 119.1 C59.6 125.9 76.6 141.2 80.0 165.0 Z M80.0 165.0 L49.4 132.7 M80.0 125.0 C99.5 120.5 114.5 105.5 117.5 84.5 C98.0 90.5 83.0 104.0 80.0 125.0 Z M80.0 125.0 L107.0 96.5 M80.0 90.0 C63.1 86.1 50.1 73.1 47.5 54.9 C64.4 60.1 77.4 71.8 80.0 90.0 Z M80.0 90.0 L56.6 65.3 M80.0 55.0 C93.0 52.0 103.0 42.0 105.0 28.0 C92.0 32.0 82.0 41.0 80.0 55.0 Z M80.0 55.0 L98.0 36.0 M80.0 32.0 C69.6 29.6 61.6 21.6 60.0 10.4 C70.4 13.6 78.4 20.8 80.0 32.0 Z M80.0 32.0 L65.6 16.8 M80.0 16.0 C93.0 13.0 103.0 3.0 105.0 -11.0 C92.0 -7.0 82.0 2.0 80.0 16.0 Z M80.0 16.0 L98.0 -3.0'/%3E%3C/svg%3E");
 
   /* Focus colour (overridden inside dark sections) */
   --focus: var(--green-700);

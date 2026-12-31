@@ -279,6 +279,199 @@ function App() {
             <p className="section-subtitle">Featured work</p>
           </div>
 
+          {/* Cultural Etiquette Advisor AI */}
+          <div className="project-case-study reveal">
+            <div className="project-header">
+              <h3 className="project-name">Cultural Etiquette Advisor AI</h3>
+              <p className="project-tagline">AI-powered cultural advice with database + LLM architecture</p>
+              <div className="project-tech-stack">
+                <span className="tech-badge">Django</span>
+                <span className="tech-badge">Python</span>
+                <span className="tech-badge">NVIDIA API</span>
+                <span className="tech-badge">Llama 3.1</span>
+                <span className="tech-badge">spaCy</span>
+                <span className="tech-badge">SQLite</span>
+              </div>
+            </div>
+            <div className="project-content">
+              <div className="project-sections">
+                <div className="project-section">
+                  <h4 className="project-section-title">Problem</h4>
+                  <p className="project-section-text">
+                    Users traveling or doing business internationally faced scattered info, context-insensitive advice, and no personalization.
+                  </p>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Solution</h4>
+                  <p className="project-section-text">
+                    Built a hybrid database + LLM system that combines 80+ countries of cultural data with Llama 3.1 for intelligent, context-aware advice.
+                  </p>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Challenges Solved</h4>
+                  <p className="project-section-text">
+                    Location detection accuracy, API reliability with exponential backoff, LLM context relevance, and multi-turn conversation memory.
+                  </p>
+                </div>
+              </div>
+              <div className="project-sections">
+                <div className="project-section">
+                  <h4 className="project-section-title">Key Features</h4>
+                  <div className="project-features">
+                    <div className="feature-item">Contextual AI Chat</div>
+                    <div className="feature-item">Auto Location Detection</div>
+                    <div className="feature-item">Persistent Chat History</div>
+                    <div className="feature-item">Multi-User Support</div>
+                    <div className="feature-item">API Monitoring</div>
+                    <div className="feature-item">Intent Detection</div>
+                  </div>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Future Enhancements</h4>
+                  <p className="project-section-text">
+                    Gemini fallback activation, better NLP with fuzzy matching, frontend improvements, and containerization for cloud deployment.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="project-actions">
+              <a
+                href="https://github.com/niranjanabaalu/cultural-etiquette-advisor-ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                View on GitHub
+              </a>
+            </div>
+          </div>
+
+          {/* Binarization and Enhancement of Degraded Documents */}
+          <div className="project-case-study reveal">
+            <div className="project-header">
+              <h3 className="project-name">Binarization and Enhancement of Degraded Documents</h3>
+              <p className="project-tagline">Digital image processing application that improves the readability of degraded documents through enhancement, noise removal, and binarization techniques</p>
+              <div className="project-tech-stack">
+                <span className="tech-badge">Python</span>
+                <span className="tech-badge">Streamlit</span>
+                <span className="tech-badge">OpenCV</span>
+                <span className="tech-badge">NumPy</span>
+                <span className="tech-badge">scikit-image</span>
+              </div>
+            </div>
+            <div className="project-content">
+              <div className="project-sections">
+                <div className="project-section">
+                  <h4 className="project-section-title">Problem</h4>
+                  <p className="project-section-text">
+                    Degraded, aged and low-contrast document scans are difficult to read and to process automatically.
+                  </p>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Solution</h4>
+                  <p className="project-section-text">
+                    Built a Streamlit application that guides a document through enhancement, noise removal, binarization and morphological clean-up, comparing the classic algorithms side by side.
+                  </p>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Challenges Solved</h4>
+                  <p className="project-section-text">
+                    Handled uneven illumination and noise, made local thresholding (Sauvola, Niblack) robust on small images, and compared results objectively using standard binarization metrics.
+                  </p>
+                </div>
+              </div>
+              <div className="project-sections">
+                <div className="project-section">
+                  <h4 className="project-section-title">Key Features</h4>
+                  <div className="project-features">
+                    <div className="feature-item">Document Upload & Preview</div>
+                    <div className="feature-item">Contrast Enhancement (CLAHE)</div>
+                    <div className="feature-item">Noise Removal Filters</div>
+                    <div className="feature-item">Multiple Binarization Methods</div>
+                    <div className="feature-item">Morphological Clean-up</div>
+                    <div className="feature-item">Evaluation Metrics & Export</div>
+                  </div>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Outcome</h4>
+                  <p className="project-section-text">
+                    Delivered an interactive pipeline that restores legibility and lets users measure binarization quality, producing clean, readable text output.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="project-actions">
+              {/* No GitHub link for this project */}
+            </div>
+          </div>
+
+          {/* DeepTrace – AI-Based Deepfake Video Detection */}
+          <div className="project-case-study reveal">
+            <div className="project-header">
+              <h3 className="project-name">DeepTrace – AI-Based Deepfake Video Detection</h3>
+              <p className="project-tagline">AI-based web application that analyzes uploaded videos and predicts whether they are REAL or FAKE using face detection and deep learning</p>
+              <div className="project-tech-stack">
+                <span className="tech-badge">Python</span>
+                <span className="tech-badge">Django</span>
+                <span className="tech-badge">PyTorch</span>
+                <span className="tech-badge">EfficientNet-B0</span>
+                <span className="tech-badge">OpenCV</span>
+                <span className="tech-badge">YuNet</span>
+              </div>
+            </div>
+            <div className="project-content">
+              <div className="project-sections">
+                <div className="project-section">
+                  <h4 className="project-section-title">Problem</h4>
+                  <p className="project-section-text">
+                    Manipulated videos make it increasingly difficult to distinguish authentic content from fake videos.
+                  </p>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Solution</h4>
+                  <p className="project-section-text">
+                    Developed a Django-based application that detects faces in video frames using YuNet and classifies extracted face crops using EfficientNet-B0. It aggregates individual predictions to generate an overall video-level result.
+                  </p>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Challenges Solved</h4>
+                  <p className="project-section-text">
+                    Integrated face detection with deep-learning classification, implemented video-frame sampling and preprocessing, and aggregated individual predictions into video-level results.
+                  </p>
+                </div>
+              </div>
+              <div className="project-sections">
+                <div className="project-section">
+                  <h4 className="project-section-title">Key Features</h4>
+                  <div className="project-features">
+                    <div className="feature-item">Video Upload and Analysis</div>
+                    <div className="feature-item">Automated Face Detection</div>
+                    <div className="feature-item">Deepfake Classification</div>
+                    <div className="feature-item">Video-Level Prediction</div>
+                    <div className="feature-item">Analysis Statistics and Results</div>
+                    <div className="feature-item">User Authentication</div>
+                  </div>
+                </div>
+                <div className="project-section">
+                  <h4 className="project-section-title">Experimental Results</h4>
+                  <p className="project-section-text">
+                    Preliminary results on a FaceForensics++ subset: face-crop test accuracy of 66.48% and video-level test accuracy of 80% (16 of 20 videos). These are early experimental results, not guaranteed real-world detection performance.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="project-actions">
+              <a
+                href="https://github.com/niranjanabaalu/DeepTrace"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                View on GitHub
+              </a>
+            </div>
+          </div>
+
           {/* Art Vault Auctions */}
           <div className="project-case-study reveal">
             <div className="project-header">
@@ -406,73 +599,6 @@ function App() {
               >
                 View on GitHub
               </a>*/}
-            </div>
-          </div>
-
-          {/* Cultural Etiquette Advisor AI */}
-          <div className="project-case-study reveal">
-            <div className="project-header">
-              <h3 className="project-name">Cultural Etiquette Advisor AI</h3>
-              <p className="project-tagline">AI-powered cultural advice with database + LLM architecture</p>
-              <div className="project-tech-stack">
-                <span className="tech-badge">Django</span>
-                <span className="tech-badge">Python</span>
-                <span className="tech-badge">NVIDIA API</span>
-                <span className="tech-badge">Llama 3.1</span>
-                <span className="tech-badge">spaCy</span>
-                <span className="tech-badge">SQLite</span>
-              </div>
-            </div>
-            <div className="project-content">
-              <div className="project-sections">
-                <div className="project-section">
-                  <h4 className="project-section-title">Problem</h4>
-                  <p className="project-section-text">
-                    Users traveling or doing business internationally faced scattered info, context-insensitive advice, and no personalization.
-                  </p>
-                </div>
-                <div className="project-section">
-                  <h4 className="project-section-title">Solution</h4>
-                  <p className="project-section-text">
-                    Built a hybrid database + LLM system that combines 80+ countries of cultural data with Llama 3.1 for intelligent, context-aware advice.
-                  </p>
-                </div>
-                <div className="project-section">
-                  <h4 className="project-section-title">Challenges Solved</h4>
-                  <p className="project-section-text">
-                    Location detection accuracy, API reliability with exponential backoff, LLM context relevance, and multi-turn conversation memory.
-                  </p>
-                </div>
-              </div>
-              <div className="project-sections">
-                <div className="project-section">
-                  <h4 className="project-section-title">Key Features</h4>
-                  <div className="project-features">
-                    <div className="feature-item">Contextual AI Chat</div>
-                    <div className="feature-item">Auto Location Detection</div>
-                    <div className="feature-item">Persistent Chat History</div>
-                    <div className="feature-item">Multi-User Support</div>
-                    <div className="feature-item">API Monitoring</div>
-                    <div className="feature-item">Intent Detection</div>
-                  </div>
-                </div>
-                <div className="project-section">
-                  <h4 className="project-section-title">Future Enhancements</h4>
-                  <p className="project-section-text">
-                    Gemini fallback activation, better NLP with fuzzy matching, frontend improvements, and containerization for cloud deployment.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="project-actions">
-              <a
-                href="https://github.com/niranjanabaalu/cultural-etiquette-advisor-ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-              >
-                View on GitHub
-              </a>
             </div>
           </div>
         </div>
